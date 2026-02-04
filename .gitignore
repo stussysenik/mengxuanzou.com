@@ -1,0 +1,44 @@
+# Dependencies
+node_modules
+
+# Build output
+.output
+/.svelte-kit
+/build
+
+# Deployment
+.vercel
+.netlify
+.wrangler
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+/coverage
+/playwright-report
+/test-results
+
+# Claude
+.claude/
