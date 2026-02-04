@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-	<title>Mengxuan Zou | Audio-Visual Artist</title>
+	<title>MXZ | AUDIO-VISUAL VERSE</title>
 	<meta name="description" content="Time, intention and soul purpose. Audio-visual moments by Mengxuan Zou." />
 </svelte:head>
 

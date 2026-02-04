@@ -6,9 +6,14 @@ Personal landing page for Mengxuan Zou — filmmaker, sound designer, and visual
 
 M83 "Resurrection" album-inspired dark aesthetic featuring:
 
-- **Deep black background** (`#0A0A0A`) with cinematic red typography (`#E63B2E`)
+- **Deep black background** (`#0A0A0A`) with cinematic red typography
 - **Film grain overlay** — CSS-only SVG noise effect with subtle animation
-- **Inter variable font** — Self-hosted for fast loading
+- **Cinematic loading screen** — Gradient line animation with blinking cursor
+- **Multi-font system:**
+  - Inter Variable — Main title and body
+  - DM Sans — mxzou.com link
+  - IBM Plex Sans — stussysenik.com link
+- **Sharp WIP badge** — Red glow on hover
 - **Reduced motion support** — Respects `prefers-reduced-motion`
 
 ## Tech Stack
