@@ -1,6 +1,20 @@
+<div align="center">
+
 # mengxuanzou.com
 
-Personal landing page for Mengxuan Zou — filmmaker, sound designer, and visual storyteller.
+### Personal landing page for Mengxuan Zou
+
+[![Language](https://img.shields.io/github/languages/top/stussysenik/mengxuanzou.com?style=flat-square)]()
+[![Last Commit](https://img.shields.io/github/last-commit/stussysenik/mengxuanzou.com?style=flat-square)]()
+[![Repo Size](https://img.shields.io/github/repo-size/stussysenik/mengxuanzou.com?style=flat-square)]()
+
+[Live Site](https://mengxuanzoucom.vercel.app)
+
+</div>
+
+---
+
+Filmmaker, sound designer, and visual storyteller.
 
 ## Design
 
