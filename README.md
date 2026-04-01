@@ -2,6 +2,9 @@
 
 # mengxuanzou.com
 
+![Demo](demo.gif)
+
+
 ### Personal landing page for Mengxuan Zou
 
 [![Language](https://img.shields.io/github/languages/top/stussysenik/mengxuanzou.com?style=flat-square)]()
